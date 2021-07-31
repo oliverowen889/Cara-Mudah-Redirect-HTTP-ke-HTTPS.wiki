@@ -1,6 +1,6 @@
 Sumber:
 
-https://wiki.fronetzy.com/cara-mudah-redirect-http-ke-https/
+https://wiki.fronetzy.com/cara-mudah-redirect-http-ke-https/ and
 https://fronetzy.com
 
 Halo balik lagi dengan mimin nih, Salam sehat selalu ya guys :). Hari ini mimin akan share sedikit Cara Mudah Redirect HTTP ke HTTPS.
